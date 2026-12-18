@@ -20,3 +20,6 @@ TaskBot is a conversational To-Do list application powered by an AI SQL Agent. I
    ```bash
    git clone [https://github.com/gatikjuneja47-bit/](https://github.com/gatikjuneja47-bit/)<YOUR-REPO-NAME>.git
    cd <YOUR-REPO-NAME>
+
+## Install Dependencies
+   pip install streamlit python-dotenv langchain langchain-community langchain-groq langgraph sqlalchemy
